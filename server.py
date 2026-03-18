@@ -38,6 +38,9 @@ def get_depth_batch():
 
 
     # return the results
+
+    # NOTE, you can only send a dict
+    # you can not send a list of dicts!
     buffer = io.BytesIO()
     np.savez_compressed(
         buffer,
